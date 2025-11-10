@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeafSenseAI - Plant Disease Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌿 LeafSenseAI</h1>
+            <p>AI-Powered Plant Disease Detection & Health Analysis</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <h2>Upload Plant Leaf Image</h2>
+                <form action="/predict" method="post" enctype="multipart/form-data" class="upload-form">
+                    <div class="file-input-wrapper">
+                        <input type="file" name="file" accept="image/*" required>
+                        <span class="file-input-label">Choose Image</span>
+                    </div>
+                    <button type="submit" class="analyze-btn">Analyze Plant Health</button>
+                </form>
+                
+                <div class="supported-plants">
+                    <h3>🌱 Supported Plants</h3>
+                    <div class="plant-categories">
+                        <div class="category">
+                            <h4>Vegetables</h4>
+                            <p>Tomato, Potato, Cabbage, Cucumber, etc.</p>
+                        </div>
+                        <div class="category">
+                            <h4>Fruits</h4>
+                            <p>Apple, Mango, Banana, Grape, etc.</p>
+                        </div>
+                        <div class="category">
+                            <h4>Indoor Plants</h4>
+                            <p>Aloe Vera, Snake Plant, Peace Lily, etc.</p>
+                        </div>
+                        <div class="category">
+                            <h4>Flowering Plants</h4>
+                            <p>Rose, Lily, Jasmine, Orchid, etc.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by AI & Computer Vision | LeafSenseAI © 2024</p>
+        </footer>
+    </div>
+</body>
+</html>

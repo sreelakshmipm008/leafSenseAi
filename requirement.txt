@@ -1,0 +1,1 @@
+pip install --upgrade pip setuptools wheel tensorflow flask numpy pandas scikit-learn matplotlib pillow
